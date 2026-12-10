@@ -1,1 +1,1 @@
-window.DATA_INDEX = [{"year":"2570","dataDate":"09/12/2569 08:20","rows":121138},{"year":"2569","dataDate":"16/11/2569 14:14","rows":201630},{"year":"2568","dataDate":"18/11/2568 02:56","rows":215648}];
+window.DATA_INDEX = [{"year":"2570","dataDate":"10/12/2569 12:54","rows":122680},{"year":"2569","dataDate":"16/11/2569 14:14","rows":201630},{"year":"2568","dataDate":"18/11/2568 02:56","rows":215648}];
